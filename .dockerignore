@@ -1,0 +1,7 @@
+.git
+out
+*.md
+!README.md
+scripts
+NOTES_AI_BUGS.md
+UNVERIFIED.md

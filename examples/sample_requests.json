@@ -1,0 +1,65 @@
+[
+  {
+    "bond": {"id": "GOVT-4.25-2033", "face": 100, "coupon_rate": 0.0425, "frequency": 2,
+             "issue_date": "2023-08-15", "maturity_date": "2033-08-15",
+             "day_count": "ACT/ACT-ICMA", "business_day_convention": "following", "settlement_lag": 1},
+    "trade_date": "2026-12-04",
+    "yield": 0.041
+  },
+  {
+    "bond": {"id": "CORP-7.5-2028-EOM", "face": 100, "coupon_rate": 0.075, "frequency": 2,
+             "issue_date": "2021-03-31", "maturity_date": "2028-03-31",
+             "day_count": "30/360US", "business_day_convention": "modified_following",
+             "end_of_month": true, "settlement_lag": 2},
+    "trade_date": "2026-12-04",
+    "clean_price": 101.25
+  },
+  {
+    "bond": {"id": "ZCB-2030", "face": 100, "frequency": 0,
+             "issue_date": "2025-01-01", "maturity_date": "2030-01-01",
+             "day_count": "ACT/365F", "business_day_convention": "following", "compounding_frequency": 1},
+    "settlement_date": "2026-12-07",
+    "yield": 0.07
+  },
+  {
+    "bond": {"id": "STUB-8.25-2031", "face": 100, "coupon_rate": 0.0825, "frequency": 2,
+             "issue_date": "2026-03-01", "maturity_date": "2031-01-15",
+             "day_count": "30E/360", "business_day_convention": "following"},
+    "settlement_date": "2026-12-07",
+    "yield": 0.09
+  },
+  {
+    "bond": {"id": "QTR-9-2029-ACT360", "face": 1000000, "coupon_rate": 0.09, "frequency": 4,
+             "issue_date": "2024-06-28", "maturity_date": "2029-06-28",
+             "day_count": "ACT/360", "business_day_convention": "modified_following",
+             "end_of_month": true, "holidays": ["2026-12-25", "2026-12-28", "2027-01-01"], "settlement_lag": 1},
+    "trade_date": "2026-12-04",
+    "dirty_price": 1015000
+  },
+  {
+    "bond": {"id": "CURVE-6.5-2034", "face": 100, "coupon_rate": 0.065, "frequency": 1,
+             "issue_date": "2024-02-29", "maturity_date": "2034-02-28",
+             "day_count": "ACT/ACT-ISDA", "business_day_convention": "following"},
+    "settlement_date": "2026-12-07",
+    "curve": {"interpolation": "loglinear", "points": [
+      {"tenor": 0.5, "rate": 0.0355}, {"tenor": 1, "rate": 0.0365}, {"tenor": 2, "rate": 0.0385},
+      {"tenor": 5, "rate": 0.0410}, {"tenor": 10, "rate": 0.0440}, {"tenor": 30, "rate": 0.0475}]},
+    "z_spread": 0.012
+  },
+  {
+    "bond": {"id": "CURVE-SOLVE-ZSPREAD", "face": 100, "coupon_rate": 0.065, "frequency": 1,
+             "issue_date": "2024-02-29", "maturity_date": "2034-02-28",
+             "day_count": "ACT/ACT-ISDA", "business_day_convention": "following"},
+    "settlement_date": "2026-12-07",
+    "curve": {"interpolation": "linear", "points": [
+      {"tenor": 0.5, "rate": 0.0355}, {"tenor": 1, "rate": 0.0365}, {"tenor": 2, "rate": 0.0385},
+      {"tenor": 5, "rate": 0.0410}, {"tenor": 10, "rate": 0.0440}, {"tenor": 30, "rate": 0.0475}]},
+    "clean_price": 108.4
+  },
+  {
+    "bond": {"id": "MALFORMED-NEG-FACE", "face": -1, "coupon_rate": 0.05, "frequency": 2,
+             "issue_date": "2024-01-15", "maturity_date": "2029-01-15", "day_count": "30/360US"},
+    "settlement_date": "2026-12-07",
+    "yield": 0.05
+  }
+]
